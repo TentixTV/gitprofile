@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 96" width="1200" height="96" role="img" aria-label="03 — RENDER PIPELINE">
+<style>
+  .mono { font-family: Consolas,'SF Mono','JetBrains Mono','DejaVu Sans Mono','Liberation Mono',Menlo,monospace; }
+  .blink { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0 } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+
+  .gl { animation: gl 4.5s infinite steps(1); }
+  @keyframes gl { 0%,100% { transform: translate(0,0); opacity: 0 } 70% { opacity: .9; transform: translate(-5px,1px) } 72% { transform: translate(4px,-1px) } 74% { opacity: 0 } }
+  .run { animation: run 2.8s cubic-bezier(.7,0,.3,1) infinite; }
+  @keyframes run { from { transform: translateX(352px) } to { transform: translateX(1180px) } }
+</style>
+<defs>
+  <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+  <feGaussianBlur stdDeviation="3" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+  <filter id="glow2" x="-60%" y="-60%" width="220%" height="220%">
+  <feGaussianBlur stdDeviation="7" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1.4" fill="#000" opacity=".38"/></pattern>
+  <radialGradient id="vig" cx="50%" cy="50%" r="75%">
+    <stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/>
+  </radialGradient>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7"/>
+    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 0"/>
+    <feComposite operator="in" in2="SourceGraphic"/>
+  </filter>
+  <linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#FF0033"/><stop offset="1" stop-color="#FF0033" stop-opacity="0"/></linearGradient>
+  <linearGradient id="bm" x1="0" x2="1"><stop offset="0" stop-color="#FF0033" stop-opacity="0"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>
+</defs>
+<text x="20" y="72" font-family="'Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="70" fill="none" stroke="#FF0033" stroke-width="1.6" filter="url(#glow)" letter-spacing="2">03</text>
+<text x="20" y="72" font-family="'Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="70" fill="#FF0033" fill-opacity=".08" letter-spacing="2">03</text>
+<g class="mono" font-weight="700" font-size="30" letter-spacing="4">
+  <text x="150" y="52" fill="#FF0033" class="gl">RENDER PIPELINE</text>
+  <text x="150" y="52" fill="#FFFFFF">RENDER PIPELINE</text>
+</g>
+<text x="152" y="78" class="mono" font-size="13" letter-spacing="3" fill="#8A8F98">FROM CONCEPT TO FINAL FRAME</text>
+<rect x="472" y="41" width="708" height="1.5" fill="url(#ln)"/>
+<rect x="0" y="39.5" width="120" height="4.5" rx="2" fill="url(#bm)" class="run" filter="url(#glow)"/>
+<rect x="460" y="36" width="10" height="10" fill="#FF0033" class="blink" filter="url(#glow)"/>
+</svg>
