@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 124" width="1200" height="124" role="img" aria-label="Tape 01: SUBJEKT">
+<style>
+  .mono { font-family: Consolas,'SF Mono','JetBrains Mono','DejaVu Sans Mono','Liberation Mono',Menlo,monospace; }
+  .blink { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0 } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+
+  .gl { animation: gl 5.5s infinite steps(1); }
+  @keyframes gl { 0%,100% { transform: none; opacity: 0 } 70% { opacity: .85; transform: translate(-6px,1px) } 71.5% { transform: translate(5px,-1px) } 73% { opacity: 0 } }
+  .fl { animation: fl 6s infinite steps(1); }
+  @keyframes fl { 0%,100% { opacity: 1 } 41% { opacity: .3 } 42% { opacity: 1 } 43% { opacity: .55 } 44% { opacity: 1 } }
+</style>
+<defs>
+  <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+  <feGaussianBlur stdDeviation="3" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+  <filter id="glow2" x="-60%" y="-60%" width="220%" height="220%">
+  <feGaussianBlur stdDeviation="7" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1.4" fill="#000" opacity=".38"/></pattern>
+  <radialGradient id="vig" cx="50%" cy="50%" r="75%">
+    <stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/>
+  </radialGradient>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7"/>
+    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 0"/>
+    <feComposite operator="in" in2="SourceGraphic"/>
+  </filter><filter id="nz0" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1.1 -.15"/><feComposite operator="in" in2="SourceGraphic"/></filter><filter id="nz1" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="11"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1.1 -.15"/><feComposite operator="in" in2="SourceGraphic"/></filter><filter id="nz2" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="29"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1.1 -.15"/><feComposite operator="in" in2="SourceGraphic"/></filter>
+  <linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <clipPath id="cp"><rect width="1200" height="124" rx="10"/></clipPath>
+</defs>
+<g clip-path="url(#cp)">
+<rect width="1200" height="124" fill="#000"/>
+<!-- cassette -->
+<g transform="translate(24 0)">
+  <rect x="0" y="24" width="132" height="78" rx="7" fill="#0b0b0b" stroke="#fff" stroke-width="1.6"/>
+  <rect x="12" y="32" width="108" height="20" rx="2" fill="#e9e9e9"/>
+  <text x="66" y="46" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#000" letter-spacing="2">T3X // 01</text>
+  <rect x="26" y="50" width="80" height="26" rx="12" fill="#000" stroke="#fff" stroke-opacity=".5"/>
+  <g transform="translate(40 62)"><circle r="17" fill="#000" stroke="#fff" stroke-width="1.5"/><g stroke="#fff" stroke-width="2"><line x1="0" y1="-13" x2="0" y2="-5"/><line x1="11" y1="6.5" x2="4.5" y2="2.5"/><line x1="-11" y1="6.5" x2="-4.5" y2="2.5"/><animateTransform attributeName="transform" type="rotate" values="0;360" dur="2.4s" repeatCount="indefinite"/></g><circle r="3" fill="#fff"/></g><g transform="translate(92 62)"><circle r="17" fill="#000" stroke="#fff" stroke-width="1.5"/><g stroke="#fff" stroke-width="2"><line x1="0" y1="-13" x2="0" y2="-5"/><line x1="11" y1="6.5" x2="4.5" y2="2.5"/><line x1="-11" y1="6.5" x2="-4.5" y2="2.5"/><animateTransform attributeName="transform" type="rotate" values="0;360" dur="2.4s" repeatCount="indefinite"/></g><circle r="3" fill="#fff"/></g>
+  <path d="M34 102 L42 90 H90 L98 102" fill="none" stroke="#fff" stroke-opacity=".6"/>
+</g>
+<g class="mono">
+  <text x="184" y="40" fill="#8a8a8a" font-size="13" letter-spacing="6">TAPE 01</text>
+  <text x="182" y="80" fill="#5c5c5c" font-size="34" font-weight="700" letter-spacing="5" class="gl">SUBJEKT</text>
+  <text x="182" y="80" fill="#fff" font-size="34" font-weight="700" letter-spacing="5" class="fl">SUBJEKT</text>
+  <text x="184" y="106" fill="#8a8a8a" font-size="12" letter-spacing="4">WER IST T3X</text>
+  <rect x="386" y="66" width="714" height="1.2" fill="url(#ln)"/>
+  <text x="1170" y="40" text-anchor="end" fill="#fff" font-size="14" letter-spacing="3">▶ 00:01:13</text>
+  <text x="1170" y="106" text-anchor="end" fill="#8a8a8a" font-size="12" letter-spacing="3"><tspan fill="#E0001B" class="blink">●</tspan> REC</text>
+</g>
+<rect width="1200" height="124" fill="#fff" filter="url(#nz0)" opacity="0"><animate attributeName="opacity" values="0.1;0;0" dur=".24s" calcMode="discrete" repeatCount="indefinite"/></rect><rect width="1200" height="124" fill="#fff" filter="url(#nz1)" opacity="0"><animate attributeName="opacity" values="0;0.1;0" dur=".24s" calcMode="discrete" repeatCount="indefinite"/></rect><rect width="1200" height="124" fill="#fff" filter="url(#nz2)" opacity="0"><animate attributeName="opacity" values="0;0;0.1" dur=".24s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<rect width="1200" height="124" fill="url(#scan)"/>
+</g>
+<rect x=".5" y=".5" width="1199" height="123" rx="10" fill="none" stroke="#fff" stroke-opacity=".22"/>
+</svg>
